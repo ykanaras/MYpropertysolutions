@@ -3,4 +3,9 @@ Allow: /
 Disallow: /calc.html
 Disallow: /calc
 
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /calc.html
+Disallow: /calc
+
 Sitemap: https://mypropertysolutionsmd.com/sitemap.xml

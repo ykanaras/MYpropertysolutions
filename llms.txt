@@ -4,11 +4,12 @@
 
 MY Property Solutions provides tenant placement, full-service residential property management, rental marketing, applicant screening, rent collection, maintenance coordination, property inspections, lease support and renewals, and day-to-day tenant communication.
 
+Full-service management is 80% of one full month's rent for placement plus 8% monthly; quarterly inspections are included. There are no setup fees, separate routine inspection fees, or maintenance invoice markups. Tenant placement only is 90% of one full month's rent; existing-tenant management is 10% monthly. See the published pricing page and agreement for details.
+
 ## Primary Pages
 
 - [Home](https://mypropertysolutionsmd.com/): Overview of MY Property Solutions, property management services, service areas, and featured rentals.
 - [Work With Us](https://mypropertysolutionsmd.com/Work-With-Us.html): Property management service options, current pricing, landlord support, and management information.
-- [Available Properties](https://mypropertysolutionsmd.com/available-properties.html): Rental property information and links to current listings.
 - [Current Rental Listings](https://propertymanage.biz/u65080/rentals/listings): Current availability, rental pricing, photos, and listing details.
 - [Leased Properties](https://mypropertysolutionsmd.com/leased-properties.html): Examples of properties leased by MY Property Solutions.
 - [About](https://mypropertysolutionsmd.com/about.html): Information about the company, local focus, and services.
@@ -61,3 +62,16 @@ See [Property Management Services](https://mypropertysolutionsmd.com/Work-With-U
 ## Freshness Guidance
 
 Rental availability, rental prices, property details, service pricing, and policies can change. For current rental information, use the Current Rental Listings page. For current property-management services and fees, use the Work With Us page. For direct confirmation, contact MY Property Solutions.
+
+
+## Owner guides
+- [How Much Does Property Management Cost in Cecil County, MD?](https://mypropertysolutionsmd.com/blog/cecil-county-property-management-cost.html): Compare published management fees, leasing fees and actual ownership expenses for a Cecil County rental.
+- [How to Legally Rent Out Your Home in Cecil County, Maryland](https://mypropertysolutionsmd.com/blog/renting-out-your-home-cecil-county.html): A practical landlord checklist for local requirements, lead compliance, safety, screening and leasing.
+- [Maryland Rental Lead Paint Requirements for Landlords](https://mypropertysolutionsmd.com/blog/maryland-rental-lead-paint-requirements.html): Understand pre-1978 rental registration, risk reduction inspections, certificates and tenant disclosures.
+- [How to Choose a Property Management Company in Harford County](https://mypropertysolutionsmd.com/blog/choose-property-management-harford-county.html): Compare local knowledge, fees, inspection policies, maintenance practices and communication before hiring a manager.
+- [Renting Out Your Home Near Aberdeen Proving Ground](https://mypropertysolutionsmd.com/blog/renting-out-home-near-aberdeen-proving-ground.html): A long-term rental preparation guide for owners near APG in Harford and Cecil counties.
+- [Rental Property Registration in Havre de Grace, Maryland](https://mypropertysolutionsmd.com/blog/havre-de-grace-rental-registration.html): Check the city’s long-term rental registration process, lead documentation and preparation steps.
+- [What Can I Rent My Home for in North East, Maryland?](https://mypropertysolutionsmd.com/blog/rental-value-north-east-maryland.html): Learn how to estimate rent from comparable homes, condition, utilities and historical local leasing examples.
+- [Hidden Property Management Fees Landlords Should Watch For](https://mypropertysolutionsmd.com/blog/hidden-property-management-fees.html): A fee checklist covering setup, placement, inspection, repair markups, renewals and cancellation terms.
+- [How to Switch Property Management Companies in Maryland](https://mypropertysolutionsmd.com/blog/switch-property-management-companies-maryland.html): Prepare a smooth management handover with leases, deposits, tenant communication and maintenance records.
+- [Managing a Maryland Rental Property While Living Out of State](https://mypropertysolutionsmd.com/blog/out-of-state-maryland-rental-management.html): A practical plan for remote owners of Cecil and Harford County rental homes.
